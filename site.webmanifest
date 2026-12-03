@@ -1,0 +1,27 @@
+{
+  "name": "Asad Ilyas - .NET & GIS Developer Portfolio",
+  "short_name": "Asad Ilyas",
+  "description": "Full Stack .NET Developer and GIS Specialist. Founder of Toolfrnd.com.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#6366f1",
+  "orientation": "portrait",
+  "lang": "en",
+  "scope": "/",
+  "icons": [
+    {
+      "src": "/images/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/images/apple-touch-icon.svg",
+      "sizes": "180x180",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["portfolio", "business", "productivity"]
+}
